@@ -1,61 +1,46 @@
-<p align="center">
-  <img src="Sasuke-Rinnegan.jpg" width="100%" />
-</p>
-
-<div align="center">
-
-</div>
-
 ## About
 
-Computer Science student focused on data analysis, business intelligence, and reporting.
+Data Analyst interested in
+data analytics, business intelligence, and data engineering.
 
-I work with Excel, SQL, Python, and Power BI to clean data, explore trends, and build dashboards. I am interested in using data to answer business questions and explain what the results mean.
+Experienced with SQL, Python, Power BI, and Excel for
+data analysis, data modeling, and interactive reporting.
 
 ---
 
 ## Featured Project
 
-### Olist E-Commerce Sales & Delivery Performance
+### U.S. Housing Market Intelligence
 
-An Excel analysis of Brazilian e-commerce data covering sales, delivery performance, and customer reviews. The dashboard includes monthly sales trends, top product categories, late deliveries by state, and review scores by delivery performance.
+An end-to-end data analytics project examining historical
+home values, mortgage rates, and housing affordability
+across 895 geographic regions, including the national series.
 
-I used Power Query to prepare the data and Power Pivot to build the model and DAX measures. The project also documents data quality issues, validation checks, and the limits of the findings.
+Built using Python for data preparation, PostgreSQL for
+analytical calculations and dimensional modeling, and
+Power BI for interactive reporting.
 
-**Tools:** Excel · Power Query · Power Pivot · DAX · PivotTables · PivotCharts
+**Tools:** Python · pandas · PostgreSQL · Power BI · DAX
 
-[View Repository](https://github.com/colecoey/ProfitabilityAnalysis)
+[View Repository](https://github.com/colecoey/us-housing-market-intelligence)
 
 ---
 
 ## Skills
 
-### Languages
+<img src="https://skillicons.dev/icons?i=python,cpp,java,postgres,git,linux,vscode" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,java" />
-</p>
+**Languages:** SQL · Python · C++ · Java
 
-SQL · Python for data analysis · C++ · Java
+**Tools:** PostgreSQL · SQL Server · pandas · Excel · Power BI · Power Query · Power Pivot · DAX · Git
 
-### Tools & Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,linux,vscode,opencv" />
-</p>
-
-Excel · Power Query · Power Pivot · DAX · Power BI · SQL Server · ETL
-
-### Data Analysis
-
-Data cleaning · Data validation · Data modeling · Dashboard development · Trend analysis · Reporting
+**Data Analysis:** Data cleaning · Data validation · Dimensional modeling · Dashboard development · Exploratory data analysis
 
 ---
 
 ## Interests
 
-- Data analysis and business intelligence
-- Sales and operational performance
-- Data quality and reliable reporting
-- Aerospace and defense data
-- Simulation and data visualization
+- Data analytics and business intelligence
+- Data engineering and automation
+- Software engineering
+- Machine learning
