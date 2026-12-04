@@ -10,7 +10,7 @@ data analysis, data modeling, and interactive reporting.
 
 ## Featured Project
 
-### U.S. Housing Market Intelligence
+### us-housing-market-analysis
 
 An end-to-end data analytics project examining historical
 home values, mortgage rates, and housing affordability
