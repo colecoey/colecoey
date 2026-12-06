@@ -22,7 +22,7 @@ Power BI for interactive reporting.
 
 **Tools:** Python · pandas · PostgreSQL · Power BI · DAX
 
-[View Repository](https://github.com/colecoey/us-housing-market-intelligence)
+[View Repository](https://github.com/colecoey/us-housing-market-analysis)
 
 ---
 
